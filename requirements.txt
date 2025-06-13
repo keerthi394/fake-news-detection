@@ -1,0 +1,8 @@
+fake-news-detection/
+│
+├── fake_news_detection.py
+├── requirements.txt
+├── data/
+│   └── fake_or_real_news.csv
+├── .gitignore
+└── README.md
