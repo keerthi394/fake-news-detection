@@ -1,9 +1,9 @@
 venv/
 .venv/
 
+Fake.csv
+True.csv
+news.csv
+
 __pycache__/
 *.pyc
-
-.env
-
-news.csv
