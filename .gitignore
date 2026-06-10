@@ -7,3 +7,5 @@ news.csv
 
 __pycache__/
 *.pyc
+config.bat
+node_modules
